@@ -1,0 +1,9 @@
+/.DS_Store
+/auth.json
+/sessions
+/run-history.jsonl
+/pi-crash.log
+/skills/caddy-manager
+/skills/cloudflare-cli
+/skills
+/settings.json
